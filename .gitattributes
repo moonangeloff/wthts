@@ -1,0 +1,2 @@
+playwright/** filter=lfs diff=lfs merge=lfs -text
+ms-playwright/** filter=lfs diff=lfs merge=lfs -text
